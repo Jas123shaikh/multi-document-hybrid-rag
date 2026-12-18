@@ -1,0 +1,15 @@
+--upgrade agno
+ollama 
+beautifulsoup4 
+fastembed 
+pypdf 
+pymupdf # if needed
+python-docx
+qdrant-client
+openai
+fastapi
+uuid
+uvicorn[standard]
+python-multipart
+streamlit
+requests
