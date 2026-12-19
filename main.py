@@ -21,7 +21,7 @@ OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434")
 
 vector_db= Qdrant(
     collection="my_documents_v2",
-    url= "./qdrant_local_db",
+    path= "./qdrant_local_db",
     search_type= SearchType.hybrid,
     embedder=OllamaEmbedder(
         id="nomic-embed-text",
